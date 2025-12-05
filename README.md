@@ -1,2 +1,2 @@
 # python-file-
-i will help u learning python easily just by overviewing 
+i will help you to learn python basics by analyzing it if you insist
